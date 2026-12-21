@@ -278,12 +278,72 @@ class MekoClient:
 
     def context_search(self, *, datapack_id: str, agent_id: str, query: str,
                        limit: int = 10,
-                       conversation_id: str | None = None) -> dict:
+                       conversation_id: str | None = None,
+                       force_source: str | None = None) -> dict:
+        """Search memory, knowledge base and past conversations in
+        parallel. ``force_source`` (Tranche 3) narrows the call to one
+        source — "memory", "knowledge_base" or "conversation" — per
+        Meko's documented schema; the default searches all three."""
         args: dict = {"datapack_id": datapack_id, "agent_id": agent_id,
                       "query": query, "limit": limit}
         if conversation_id:
             args["conversation_id"] = conversation_id
+        if force_source:
+            args["force_source"] = force_source
         return self.call_tool("context_search", args)
+
+    def memory_search(self, *, datapack_id: str, agent_id: str, query: str,
+                      limit: int = 10,
+                      conversation_id: str | None = None) -> dict:
+        args: dict = {"datapack_id": datapack_id, "agent_id": agent_id,
+                      "query": query, "limit": limit}
+        if conversation_id:
+            args["conversation_id"] = conversation_id
+        return self.call_tool("memory_search", args)
+
+    # -- self-learning (Tranche 3): how well searches matched --------
+
+    def selflearning_status(self, *, datapack_id: str,
+                            last: str = "14d",
+                            conversation_id: str | None = None) -> dict:
+        args: dict = {"datapack_id": datapack_id, "last": last}
+        if conversation_id:
+            args["conversation_id"] = conversation_id
+        return self.call_tool("selflearning_status", args)
+
+    def selflearning_shortfalls(self, *, datapack_id: str, todo_id: str,
+                                page: int = 1, last: str = "14d",
+                                conversation_id: str | None = None) -> dict:
+        args: dict = {"datapack_id": datapack_id, "todo_id": todo_id,
+                      "page": page, "last": last}
+        if conversation_id:
+            args["conversation_id"] = conversation_id
+        return self.call_tool("selflearning_shortfalls", args)
+
+    def selflearning_query_log(self, *, datapack_id: str, band: str = "all",
+                               page: int = 1, last: str = "14d",
+                               conversation_id: str | None = None) -> dict:
+        args: dict = {"datapack_id": datapack_id, "band": band,
+                      "page": page, "last": last}
+        if conversation_id:
+            args["conversation_id"] = conversation_id
+        return self.call_tool("selflearning_query_log", args)
+
+    def selflearning_verify(self, *, datapack_id: str,
+                            log_id: str | None = None,
+                            test_prompt_id: str | None = None,
+                            conversation_id: str | None = None) -> dict:
+        """Replay one weak search and report the match before/after.
+        Needs a write-capable key. Run only after a memory or document
+        has changed in response to the shortfall."""
+        args: dict = {"datapack_id": datapack_id}
+        if log_id:
+            args["log_id"] = log_id
+        if test_prompt_id:
+            args["test_prompt_id"] = test_prompt_id
+        if conversation_id:
+            args["conversation_id"] = conversation_id
+        return self.call_tool("selflearning_verify", args)
 
     def knowledgebase_search(self, *, datapack_id: str, agent_id: str,
                              query: str, limit: int = 10,

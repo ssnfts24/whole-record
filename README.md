@@ -9,57 +9,132 @@ followed by a different agent that was never told.
 
 **Mara** (the keeper) and **Pell** (the companion) are synthetic,
 invented for this entry and labelled as such everywhere they appear.
-The project they keep — a market-garden planner — is fictional too.
+
+## What has actually been proven, live on Meko
+
+One command — `python3 src/proof_roundtrip.py --keeper-go` — ran the
+whole spine against a real Meko datapack (free tier), and every step
+passed. The full record is `TRANCHE2.md`; the run's own numbers are in
+`measurements/tranche2.json`.
+
+1. **Seed.** Eight knowledge documents — real public-domain items,
+   provenance-screened item by item (`PROVENANCE.md`) — uploaded to
+   the datapack's knowledge base; Mara's standing project facts stored
+   as memories.
+2. **Teach.** Agent A stated Mara's decision ("Pell's home screen
+   always shows the day first; never open on a menu") in a saved
+   conversation and stored it as a *private candidate* memory, plus a
+   junction entry joining the project and garden shelves.
+3. **Gate, verified shut.** Before promotion, the decision was absent
+   from the shared layer. An agent writing something down does not
+   make it shared.
+4. **Keeper promotion.** `memory_promote` moved both memories one-way
+   into the shared layer — the keeper's act, recorded by Meko in the
+   datapack's traces.
+5. **Follow, cold.** Agent B — a fresh client, a different agent_id,
+   no instruction repeated — found the decision through
+   `context_search`, arriving from the garden shelf's side, and formed
+   the build instruction from it: day-first, no opening menu.
+6. **Witness.** Agent C answered "why did B do it that way?"
+   citation-first: every sentence names the memory, its writer, its
+   session, or the promotion it rests on.
 
 ## The pattern
 
 - **One record, named sections.** Identity, goods, decisions, cards,
-  honours, voice, traces — a companion's whole record in one datapack.
+  honours, voice, traces — a companion's whole record in one datapack,
+  laid out as named shelves with junction entries where one shelf's
+  matter bears on another's.
 - **A learning is a candidate until the keeper promotes it.** Agents
   write; only the keeper's gate makes a learning shared, and the
-  promotion itself is recorded in the traces.
-- **Additions-only union.** Parallel sessions merge by union. Nothing is
-  overwritten; a conflict refuses the merge and names why.
+  promotion itself is recorded in the traces. This is Meko's governed
+  learning loop, used as designed.
+- **Additions-only union.** Parallel sessions merge by union. Nothing
+  is overwritten; a conflict refuses the merge and names why.
 - **Damaged records are refused whole.** Every section and the whole
-  carry checksums. A record cut mid-write or tampered with is refused —
-  never partially read, never silently repaired.
-- **A witness answers "why?"** A small agent walks the traces and
-  explains, in plain words, why another agent acted as it did.
+  carry checksums. A record cut mid-write or tampered with is refused
+  — never partially read, never silently repaired.
+- **Carriage in shorthand.** Where a record moves between agents as a
+  payload (not as searchable memory), it rides in a small public
+  shorthand codec and is decoded exact on arrival — or refused whole,
+  under the same law as a damaged record.
+
+The pattern is credited where it stands: it is the record law of the
+house that built this entry (the Spark Update Gate, Nov 27, 2026 — no
+build ships without round-trip proof; migration is lossless only),
+running in public, at miniature size, on Meko.
+
+## The numbers (measured here, reproducible here)
+
+One counter for every arm (`src/token_table.py`: word runs plus
+punctuation, applied alike to all arms), same feature task:
+
+| Arm | Est. tokens | vs paste-plain |
+|---|---|---|
+| A. paste the plain record | 746 | 1.0× |
+| B. paste the shorthand-carried record | 298 | **2.5× fewer** |
+| C. `context_search` slice, whole body as returned | 1,522 | **0.49× — search loses at this size** |
+
+Arm C is printed exactly as it measured, loss included: the live
+search returns all three source buckets as one JSON body carrying
+trace and metadata bulk, which outweighs a record this small. The
+decision-bearing text inside it is a few lines. Tranche 3 re-measures
+arm C narrowed to the memory source and counted by its found rows
+(`src/tranche3_measure.py`); both measures will stand side by side in
+`measurements/` — the old one is never edited away.
 
 ## The fence this entry keeps
 
-This is a clean-room public miniature of a pattern, built from
-synthetic cloth. It contains: no real person, no real record, no real
-companion or agent identity, no credential, no key (the Meko key, when
-used, lives in the environment as `MEKO_API_KEY` and nowhere else),
-and no material from any private collection. The demo's knowledge is
-invented for Mara and Pell. Every number quoted is measured by this
-repo's own scripts and reproducible from them.
+This is a clean-room public miniature of a pattern. It contains: no
+real person, no real record, no real companion or agent identity, no
+credential and no key (the Meko key reaches calls only through the
+registered connection or the `MEKO_API_KEY` environment variable, and
+appears nowhere in this repo), and no material from any private
+collection. The knowledge documents that crossed into the datapack
+passed a provenance screen — public domain or openly licensed, source
+named per item in `PROVENANCE.md`. Mara and Pell are synthetic; the
+project facts about them are invented; the library ground they work
+against is real and checkable.
 
 ## Layout
 
 - `src/whole_record.py` — the record spine: format, checksums,
   refusal-on-damage, the keeper's promotion gate, additions-only union.
 - `src/demo_record.py` — Mara and Pell's record, built from the spine.
-- `src/shorthand.py` — a small public shorthand for carrying a record
-  between agents at a fraction of the cost (lossless; a miniature of
-  the idea, published so its cost can be measured).
-- `src/mites_measure.py` — the measurement harness: paste-the-record vs
-  shorthand-carried vs search, counted on the same task.
+- `src/shorthand.py` — the shorthand carriage codec (lossless,
+  exact-or-refused).
+- `src/meko_client.py` — the one module that talks to Meko (a thin
+  adapter, so a Meko API change costs hours, not the entry).
+- `src/meko_layout.py` — the shelf-and-junction layout of the datapack.
+- `src/seed_ground.py` — Mara's standing project facts and the taught
+  decision.
+- `src/proof_roundtrip.py` — the live proof: teach → gate → follow →
+  witness, plus the token table over the real runs.
+- `src/tranche3_measure.py` — arm C re-measured, narrowed.
+- `src/selflearning_gap.py` — one self-learning gap named, closed,
+  and replay-verified.
+- `src/capture_follow.py` / `src/make_capture.py` — the 60-second
+  capture of the cold follow, and its renderer.
 - `tests/` — the battery. Each test names the law it proves.
 - `measurements/` — the harness's own output. Only these numbers are
   ever quoted.
-- `demo/DEMO-SCRIPT.md` — the film's shot-by-shot script (draft).
+- `demo/` — the film script, the full cut plan, and the deck skeleton.
 
 ## Run it
 
 ```sh
-python3 -m unittest discover -s tests -v   # the battery: 12 tests
-python3 src/mites_measure.py               # the token table
+python3 -m unittest discover -s tests -v   # the battery: spine 12/12, adapter mock 2/2
+python3 src/mites_measure.py               # the local token table
 python3 src/demo_record.py                 # the record, read back whole
 ```
 
-No dependencies beyond Python 3. The Meko wiring — the same spine
-standing in a real datapack, agents teaching and following across
-clients — is the next tranche; the local spine it stands on is proven
-here first.
+The live proof needs a Meko API key (free tier is enough — the whole
+Tranche 2 proof consumed 4 conversations, 9 memory adds, 1 promotion,
+1 context search, and 8 knowledge uploads against lifetime allowances
+of 1,000–10,000):
+
+```sh
+MEKO_API_KEY=... python3 src/proof_roundtrip.py --keeper-go
+```
+
+No dependencies beyond Python 3.
