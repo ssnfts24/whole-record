@@ -1,0 +1,36 @@
+{
+  "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
+  "table": {
+    "A_paste_plain": {
+      "chars": 3366,
+      "est_tokens": 746,
+      "vs_paste_plain": 1.0
+    },
+    "B_paste_shorthand": {
+      "chars": 1088,
+      "est_tokens": 298,
+      "vs_paste_plain": 2.5
+    },
+    "C_context_search": {
+      "chars": 4758,
+      "est_tokens": 1522,
+      "vs_paste_plain": 0.49
+    }
+  },
+  "log": [
+    "datapack: eb4f934f-9924-468e-b2c0-cface9ed9515",
+    "seeded knowledge document farm-hardiness-zones-frost.md (shelf:farming)",
+    "seeded knowledge document farm-canning-acid-line.md (shelf:farming)",
+    "seeded knowledge document farm-eggs-storage.md (shelf:farming)",
+    "seeded knowledge document nat-tides-and-moon.md (shelf:natural-world)",
+    "seeded knowledge document nat-three-rock-types.md (shelf:natural-world)",
+    "seeded knowledge document nat-volcano-shapes.md (shelf:natural-world)",
+    "seeded knowledge document nat-water-cycle.md (shelf:natural-world)",
+    "seeded knowledge document nat-pacific-salmon-five.md (shelf:natural-world)",
+    "seeded 7 project facts as memories",
+    "taught decision as candidate memories ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd'] in conversation 396778416ddf9d807dd3f4904dc110f0",
+    "gate verified shut: decision absent from the shared layer",
+    "keeper promoted ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd']: {\"inserted_ids\": [\"e903f1b7-4222-4048-b242-dcc913a07ecd\", \"cce602e0-b5f3-4915-8ae9-1ba846d21c73\"], \"updated_ids\": [], \"not_found_ids\": []}",
+    "agent B followed cold via context_search in conversation 5c91becd5f4a5663abe9287b587a24cc"
+  ]
+}
