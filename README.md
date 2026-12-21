@@ -73,15 +73,18 @@ punctuation, applied alike to all arms), same feature task:
 |---|---|---|
 | A. paste the plain record | 746 | 1.0× |
 | B. paste the shorthand-carried record | 298 | **2.5× fewer** |
-| C. `context_search` slice, whole body as returned | 1,522 | **0.49× — search loses at this size** |
+| C. `context_search` slice, whole body as returned (Tranche 2) | 1,522 | **0.49× — search loses at this size** |
+| C1. the same whole body, re-measured (Tranche 3) | 1,689 | 0.44× — the loss reproduces |
+| C2. whole body, narrowed at the call to the memory source | 1,468 | 0.51× — narrowing barely helps the whole body |
+| C3. the found rows only — what an agent actually reads to act | 187 | **4.0× fewer than paste** |
 
 Arm C is printed exactly as it measured, loss included: the live
-search returns all three source buckets as one JSON body carrying
-trace and metadata bulk, which outweighs a record this small. The
-decision-bearing text inside it is a few lines. Tranche 3 re-measures
-arm C narrowed to the memory source and counted by its found rows
-(`src/tranche3_measure.py`); both measures will stand side by side in
-`measurements/` — the old one is never edited away.
+search returns its source buckets as one JSON body carrying trace
+and metadata bulk, which outweighs a record this small however the
+call is narrowed (C1, C2). The decision-bearing rows inside it —
+the payload an agent must actually read in order to act — cost 187
+(C3, `src/tranche3_measure.py`). Both tranches' measures stand side
+by side in `measurements/` — the old one is never edited away.
 
 ## The fence this entry keeps
 

@@ -4,19 +4,51 @@
 scores against the five judging weights, the three weakest points,
 the honest odds — stands in the house paper
 `contextcon-tranche3-2026-12-21.md`. This file is the repo-side
-record of what Tranche 3 built and what it could not run.
+record of what Tranche 3 built, the blocker it met, and the runs
+that closed it.
 
-## The blocker
+## The blocker — and its cure
 
-Every live Meko call in this tranche returned `HTTP 401
-invalid_token` — the key behind the registered connection is not
-accepted by Meko (invalid, expired, or revoked). The Tranche 2 proof
-ran live hours earlier on the same code path; what changed since is
-the key, not the code. The cure is a fresh, unrevoked API key
-entered once through the connection's capture page. Until then the
-three live items below are **built, compiled, and blocked** — their
-scripts are in this commit, their run verdicts are this paragraph,
-and no number in this repo quotes a run that did not happen.
+Every live Meko call in this tranche's first sitting returned
+`HTTP 401 invalid_token` — the key behind the registered connection
+was not accepted by Meko (invalid, expired, or revoked). The Tranche
+2 proof had run live hours earlier on the same code path; what
+changed was the key, not the code. **The cure landed the same
+evening:** a fresh, unrevoked API key entered once through the
+connection's capture page, and the first live call answered. The
+three live items then ran back-to-back; their verdicts stand below.
+
+## Run record (Dec 21, 2026, after the cure)
+
+- **C arm re-measured** (`measurements/tranche3.json`; Tranche 2's
+  file untouched). A paste-plain 746 · B shorthand-carried 298
+  (2.5× fewer) · C1 whole body, all sources, Tranche 2's method
+  re-run **1,689** (the loss reproduces) · C2 whole body narrowed
+  with `force_source="memory"` **1,468** (narrowing barely helps —
+  the bulk rides per row) · C3 the found decision-bearing rows only
+  **187** — 4.0× fewer than paste. One counter for every arm.
+- **One self-learning gap closed** (`measurements/selflearning.json`).
+  The datapack's open `add_context` to-do named six searches that
+  found little; the top shortfall was the day-first query itself
+  (partial match, best score 0.5584). A context memory drawn from
+  the entry's own seed ground was added as a private candidate in
+  Agent A's namespace — nothing promoted, the keeper's gate not
+  bypassed. The `selflearning_verify` replay: **outcome "improved"**,
+  best score 0.5584 → 0.5680, the new context memory the top hit.
+  The band stayed "mid" — the gain is small and is printed as small.
+- **The follow capture rendered** (`capture/follow-capture.mp4`,
+  77,118 bytes, 17.5 s at the run's own pacing). One real cold
+  follow, nothing else: fresh session `2c0c8de46eeaa9cf359a5962f4a1f8a2`,
+  the search found the decision in its own words, Agent B formed the
+  day-first build instruction. Held for the keeper's verdict;
+  published nowhere.
+- **Two script cures the live shapes forced, named in the open:**
+  the search rows carry their text under the key `memory`, where
+  `tranche3_measure.py` and `capture_follow.py` read only `text` /
+  `content` — both now read `memory` too, method unchanged; and
+  `selflearning_gap.py` took the status list's first to-do (a setup
+  item already done) — it now takes the first *open* one and reads
+  its step kind from the to-do's `id`, as the live server names it.
 
 ## Built in this tranche
 
@@ -51,9 +83,8 @@ and no number in this repo quotes a run that did not happen.
 
 ## Still owed (in order)
 
-1. The credential cure, then one bench run: `tranche3_measure.py`,
-   `selflearning_gap.py --close`, `capture_follow.py` +
-   `make_capture.py` — back-to-back, under an hour.
+1. ~~The credential cure, then one bench run~~ — **done**, see the
+   run record above.
 2. The portal-trace screenshots (a signed-in browser surface; the
    exhibit names the four slots).
 3. Tranche 4's named cure: the cold follow repeated through a

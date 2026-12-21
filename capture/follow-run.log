@@ -1,0 +1,7 @@
+AGENT B — a different client. A cold session. Nobody told it.
+Session opened: 2c0c8de46eeaa9cf359a5962f4a1f8a2
+Task: "Build Pell's home screen."
+Searching shared memory first…
+Found: Mara wants Pell's home screen to show the day first and never open on a menu, because the day is the reason the screen exists.
+Agent B builds: Build Pell's home screen day-first: the day is the first thing shown; do not open on a menu.
+Taught once, by another agent. Followed cold. Nothing repeated.

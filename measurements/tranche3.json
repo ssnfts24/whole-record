@@ -1,0 +1,37 @@
+{
+  "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
+  "query": "garden planner home screen what shows first day or menu",
+  "method": "one counter (token_table.count_tokens) for every arm; C1 = Tranche 2's method re-run; C2 = force_source='memory' whole body; C3 = decision-bearing rows of C2 only",
+  "tranche2_C_for_reference": {
+    "chars": 4758,
+    "est_tokens": 1522,
+    "vs_paste_plain": 0.49
+  },
+  "table": {
+    "A_paste_plain": {
+      "chars": 3366,
+      "est_tokens": 746,
+      "vs_paste_plain": 1.0
+    },
+    "B_paste_shorthand": {
+      "chars": 1088,
+      "est_tokens": 298,
+      "vs_paste_plain": 2.5
+    },
+    "C1_search_all_sources_whole_body": {
+      "chars": 5293,
+      "est_tokens": 1689,
+      "vs_paste_plain": 0.44
+    },
+    "C2_search_memory_only_whole_body": {
+      "chars": 4632,
+      "est_tokens": 1468,
+      "vs_paste_plain": 0.51
+    },
+    "C3_search_memory_only_found_rows": {
+      "chars": 624,
+      "est_tokens": 187,
+      "vs_paste_plain": 3.99
+    }
+  }
+}

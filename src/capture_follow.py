@@ -67,7 +67,7 @@ def main() -> int:
         if found:
             return
         if isinstance(node, dict):
-            text = node.get("text") or node.get("content") or ""
+            text = node.get("text") or node.get("content") or node.get("memory") or ""
             if isinstance(text, str) and "day first" in text:
                 found = text
                 return

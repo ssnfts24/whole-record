@@ -52,7 +52,7 @@ def _rows_with_decision(bucket) -> list:
 
     def walk(node):
         if isinstance(node, dict):
-            text = node.get("text") or node.get("content") or ""
+            text = node.get("text") or node.get("content") or node.get("memory") or ""
             if isinstance(text, str) and DECISION_MARK in text:
                 rows.append(node)
             for value in node.values():

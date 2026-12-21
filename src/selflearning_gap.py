@@ -62,9 +62,15 @@ def main() -> int:
         print(json.dumps(out, indent=2))
         return 0
 
-    todo = todos[0]
+    # The live status list leads with setup to-dos already done; the
+    # first OPEN one (state "todo") is the gap to work. Live to-dos
+    # carry their step kind in "id" (add_context, clarify_prompts, …).
+    todo = next((t for t in todos if t.get("state") == "todo"), todos[0])
     todo_id = todo.get("id") or todo.get("todo_id")
-    kind = todo.get("kind") or todo.get("type") or "unknown"
+    _STEPS = ("add_context", "clarify_prompts", "refresh_sources",
+              "check_source_errors")
+    kind = (todo.get("kind") or todo.get("type")
+            or (todo_id if todo_id in _STEPS else "unknown"))
     out["todo"] = {"id": todo_id, "kind": kind}
 
     shortfalls = client.selflearning_shortfalls(
