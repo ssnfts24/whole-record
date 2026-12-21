@@ -1,0 +1,14 @@
+{
+  "A. paste-the-record": {
+    "chars": 3366,
+    "est_tokens": 1080
+  },
+  "B. shorthand-carried": {
+    "chars": 1088,
+    "est_tokens": 368
+  },
+  "C. search (task slice)": {
+    "chars": 495,
+    "est_tokens": 147
+  }
+}
