@@ -376,6 +376,13 @@ class MekoClient:
         if conversation_id:
             args["conversation_id"] = conversation_id
         reply = self.call_tool("knowledgebase_upload_document", args)
+        if reply.get("already_uploaded"):
+            # Live shape (Tranche 4): the same filename with the same
+            # content hash already stands in the knowledge base; the
+            # reply carries no URL because there is nothing to POST.
+            # The document is uploaded — that is the success this
+            # verb promises.
+            return reply
         url = reply.get("upload_url") or reply.get("presigned_url") or reply.get("url")
         if not url:
             raise MekoError(f"upload reply carried no URL: {str(reply)[:300]}")

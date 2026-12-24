@@ -39,6 +39,16 @@ passed. The full record is `TRANCHE2.md`; the run's own numbers are in
    citation-first: every sentence names the memory, its writer, its
    session, or the promotion it rests on.
 
+**Tranche 4 added three more proofs** (`TRANCHE4.md`;
+`measurements/tranche4.json`): the cold follow repeated through a
+second, independent client — the official MCP Python SDK — by
+Agent D, a seat the datapack had never seen, which found and
+followed the same decision; the union merge proven live (two
+agents' parallel additions unioned additions-only, the merged
+record written back whole and re-read whole by a third agent); and
+the whole demo path walked end to end in one run
+(`python3 src/demo_walk.py`).
+
 ## The pattern
 
 - **One record, named sections.** Identity, goods, decisions, cards,
