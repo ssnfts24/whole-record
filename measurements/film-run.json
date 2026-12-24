@@ -1,0 +1,83 @@
+{
+  "walk": "demo path, end to end (Tranche 4)",
+  "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
+  "offline_spine": {
+    "record_entries": 11
+  },
+  "gate": {
+    "checked_in_conversation": "0d9c7d381fcb90c2f30caa211c88ea0b"
+  },
+  "follow_entry_client": {
+    "conversation_id": "69de8bfacaa742827a93f820b78276a7"
+  },
+  "follow_second_client": {
+    "agent": "agent-d",
+    "client": "official MCP Python SDK (mcp 2.x, streamable HTTP)",
+    "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
+    "conversation_id": "f6777c7c543d0089c3bdcb514777ce00",
+    "query": "garden planner home screen what shows first day or menu",
+    "found_row": "Mara wants Pell's home screen to show the day first and never open on a menu, because the day is the reason the screen exists.",
+    "instruction": "Build Pell's home screen day-first: the day is the first thing shown; do not open on a menu."
+  },
+  "witness": [
+    "Agent B built the home screen day-first because the promoted memories ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd'] carry Mara's day-first decision [memories: ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd']].",
+    "Those memories were written by agent-a in the teach session [conversation: 396778416ddf9d807dd3f4904dc110f0], and became shared only when the keeper promoted them \u2014 the promotion reply stands in Tranche 2's recorded log beside them.",
+    "In this walk, agent-b retrieved the decision cold by context_search before acting [conversation: 69de8bfacaa742827a93f820b78276a7], and agent-d \u2014 a seat the datapack had never seen, speaking through the official MCP SDK \u2014 retrieved it the same way [conversation: f6777c7c543d0089c3bdcb514777ce00]."
+  ],
+  "merge_live": {
+    "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
+    "batch": "tranche4",
+    "conversations": {
+      "agent-a": "5e0af318cbe241a166113a191466452e",
+      "agent-b": "3cd0e00fe42c1ab5f6e7c6d027e680c5"
+    },
+    "added": {
+      "agent-a": "already standing (reused)",
+      "agent-b": "already standing (reused)"
+    },
+    "merged_decisions": [
+      "Seed beds are watered in the evening, never at midday.",
+      "The garden notebook opens with the week's weather before the task list."
+    ],
+    "recital": [
+      "identity: 0 entries",
+      "goods: 0 entries",
+      "decisions: 2 entries",
+      "  - [candidate] The garden notebook opens with the week's weather before the task list. (from agent-a)",
+      "  - [candidate] Seed beds are watered in the evening, never at midday. (from agent-b)",
+      "cards: 0 entries",
+      "honours: 0 entries",
+      "voice: 0 entries",
+      "traces: 0 entries"
+    ],
+    "writeback": {
+      "filename": "whole-record-merged-tranche4.md",
+      "conversation_id": "3e089e4a16f640adccf57aaaac0e36a7"
+    },
+    "reread": {
+      "conversation_id": "7fd63b0d062c36f8b36a72f04c77cb01",
+      "found": {
+        "agent-a": true,
+        "agent-b": true
+      },
+      "attempts": 1
+    }
+  },
+  "token_table": {
+    "A_paste_plain": {
+      "chars": 3366,
+      "est_tokens": 746,
+      "vs_paste_plain": 1.0
+    },
+    "B_paste_shorthand": {
+      "chars": 1088,
+      "est_tokens": 298,
+      "vs_paste_plain": 2.5
+    },
+    "C_context_search": {
+      "chars": 6834,
+      "est_tokens": 2137,
+      "vs_paste_plain": 0.35
+    }
+  }
+}

@@ -5,16 +5,16 @@
     "record_entries": 11
   },
   "gate": {
-    "checked_in_conversation": "f717b913372efd36b3685135544a801a"
+    "checked_in_conversation": "0d9c7d381fcb90c2f30caa211c88ea0b"
   },
   "follow_entry_client": {
-    "conversation_id": "b3f93a0bd66d64f742df130f2f2d28e6"
+    "conversation_id": "69de8bfacaa742827a93f820b78276a7"
   },
   "follow_second_client": {
     "agent": "agent-d",
     "client": "official MCP Python SDK (mcp 2.x, streamable HTTP)",
     "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
-    "conversation_id": "644f19fd959c738572b40d2906d8ab04",
+    "conversation_id": "f6777c7c543d0089c3bdcb514777ce00",
     "query": "garden planner home screen what shows first day or menu",
     "found_row": "Mara wants Pell's home screen to show the day first and never open on a menu, because the day is the reason the screen exists.",
     "instruction": "Build Pell's home screen day-first: the day is the first thing shown; do not open on a menu."
@@ -22,14 +22,14 @@
   "witness": [
     "Agent B built the home screen day-first because the promoted memories ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd'] carry Mara's day-first decision [memories: ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd']].",
     "Those memories were written by agent-a in the teach session [conversation: 396778416ddf9d807dd3f4904dc110f0], and became shared only when the keeper promoted them \u2014 the promotion reply stands in Tranche 2's recorded log beside them.",
-    "In this walk, agent-b retrieved the decision cold by context_search before acting [conversation: b3f93a0bd66d64f742df130f2f2d28e6], and agent-d \u2014 a seat the datapack had never seen, speaking through the official MCP SDK \u2014 retrieved it the same way [conversation: 644f19fd959c738572b40d2906d8ab04]."
+    "In this walk, agent-b retrieved the decision cold by context_search before acting [conversation: 69de8bfacaa742827a93f820b78276a7], and agent-d \u2014 a seat the datapack had never seen, speaking through the official MCP SDK \u2014 retrieved it the same way [conversation: f6777c7c543d0089c3bdcb514777ce00]."
   ],
   "merge_live": {
     "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
     "batch": "tranche4",
     "conversations": {
-      "agent-a": "df44fbc4d19a7b0ee7a79d7644c4922f",
-      "agent-b": "b1eff3636d6d909319a9cddbce3b5d3a"
+      "agent-a": "5e0af318cbe241a166113a191466452e",
+      "agent-b": "3cd0e00fe42c1ab5f6e7c6d027e680c5"
     },
     "added": {
       "agent-a": "already standing (reused)",
@@ -52,10 +52,10 @@
     ],
     "writeback": {
       "filename": "whole-record-merged-tranche4.md",
-      "conversation_id": "49a032d2bdda43d539af2b0d87f80d00"
+      "conversation_id": "3e089e4a16f640adccf57aaaac0e36a7"
     },
     "reread": {
-      "conversation_id": "794caca4c03d45969e26631e5dcee10e",
+      "conversation_id": "7fd63b0d062c36f8b36a72f04c77cb01",
       "found": {
         "agent-a": true,
         "agent-b": true

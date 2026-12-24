@@ -1,0 +1,8 @@
+{
+  "run": "control \u2014 the same task, no search (Tranche 5)",
+  "datapack": "eb4f934f-9924-468e-b2c0-cface9ed9515",
+  "agent": "agent-b",
+  "conversation_id": "6b7ab8f5b729fe7838f58b67a75f5c80",
+  "searches_made": 0,
+  "instruction": "Build Pell's home screen from the task alone: a home screen that opens on a menu."
+}

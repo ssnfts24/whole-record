@@ -49,6 +49,19 @@ record written back whole and re-read whole by a third agent); and
 the whole demo path walked end to end in one run
 (`python3 src/demo_walk.py`).
 
+**Tranche 5 struck the presentation** (`TRANCHE5.md`): the
+submission film (`demo/whole-record-film.mp4`, 4:16, rendered by
+`src/make_film.py` from the runs' own logs and receipts — the
+recorded Tranche 2 teach and gate, the standalone follow capture,
+a control run struck for the film, Agent D's SDK follow, the
+witness, the live merge, the walk's numbers) and the ten-slide
+deck (`demo/whole-record-deck.pdf`; text in `demo/DECK.md`). Two
+gates stand open, named in the open: Shot 3 is the Dec 21 capture
+run and stands at the edge of the keeper's verdict on it, and the
+portal-trace screenshots (`demo/TRACE-EXHIBIT.md`) stand owed, so
+the witness claims the API receipts only. Every word in the film
+and deck is DRAFT until the batched exact-text pass.
+
 ## The pattern
 
 - **One record, named sections.** Identity, goods, decisions, cards,

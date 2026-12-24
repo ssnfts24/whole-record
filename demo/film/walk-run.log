@@ -1,0 +1,12 @@
+datapack: eb4f934f-9924-468e-b2c0-cface9ed9515
+offline spine: round trip whole, damage refused, carriage exact, union lossless
+gate stands: the day-first decision stands promoted in the shared layer
+agent B followed cold via context_search in conversation 69de8bfacaa742827a93f820b78276a7
+follow, second client: agent-d found the decision through the official SDK in conversation f6777c7c543d0089c3bdcb514777ce00
+witness: Agent B built the home screen day-first because the promoted memories ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd'] carry Mara's day-first decision [memories: ['cce602e0-b5f3-4915-8ae9-1ba846d21c73', 'e903f1b7-4222-4048-b242-dcc913a07ecd']].
+witness: Those memories were written by agent-a in the teach session [conversation: 396778416ddf9d807dd3f4904dc110f0], and became shared only when the keeper promoted them — the promotion reply stands in Tranche 2's recorded log beside them.
+witness: In this walk, agent-b retrieved the decision cold by context_search before acting [conversation: 69de8bfacaa742827a93f820b78276a7], and agent-d — a seat the datapack had never seen, speaking through the official MCP SDK — retrieved it the same way [conversation: f6777c7c543d0089c3bdcb514777ce00].
+merge, live: parallel additions unioned, written back, re-read whole — nothing lost
+numbers: {"A_paste_plain": {"chars": 3366, "est_tokens": 746, "vs_paste_plain": 1.0}, "B_paste_shorthand": {"chars": 1088, "est_tokens": 298, "vs_paste_plain": 2.5}, "C_context_search": {"chars": 6834, "est_tokens": 2137, "vs_paste_plain": 0.35}}
+
+receipts: measurements/tranche4.json
