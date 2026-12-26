@@ -166,10 +166,10 @@ def main() -> int:
     # --- Shot 0: cold open -------------------------------------------
     card([("WHOLE RECORD", SANS_BIG, INK),
           ("One Memory, Carried Whole", SANS, GOLD),
-          ("A ContextCon entry · Team Codex of Reality", SANS_SM, MUTED)], 8)
+          ("A ContextCon entry · Team Codex of Reality", SANS_SM, MUTED)], 4)
     card([("Every agent starts from zero.", SANS_B, INK),
           ("Yesterday, Mara taught one of them something. "
-           "Watch the other one know it.", SANS, MUTED)], 12)
+           "Watch the other one know it.", SANS, MUTED)], 10)
 
     # --- Shot 1: teach once (recorded Tranche 2 run) ------------------
     beats = [(t2log[0], 2.0)]
@@ -180,7 +180,7 @@ def main() -> int:
 
     # --- Shot 2: the keeper's gate (recorded Tranche 2 run) -----------
     term_scene("SHOT 2 — THE KEEPER'S GATE · the recorded Tranche 2 run",
-               [(t2log[11], 5.0), (t2log[12], 9.0)],
+               [(t2log[11], 5.0), (t2log[12], 7.0)],
                "Nothing becomes shared until the keeper says so. "
                "And the saying is recorded.")
 
@@ -269,10 +269,13 @@ def main() -> int:
                       SANS_SM, W - 2 * MARGIN):
         draw.text((MARGIN, y + 6), ln, font=SANS_SM, fill=MUTED)
         y += 32
-    FRAMES.append((img, 20))
+    FRAMES.append((img, 16))
 
     # --- Close ----------------------------------------------------------
     card([("One memory. Every agent. Nothing lost.", SANS_B, INK),
+          ("What comes next: a fleet of coding agents on one governed "
+           "record — taught once, followed cold, every act answerable "
+           "from the traces.", SANS, MUTED),
           ("github.com/ssnfts24/whole-record", SANS, GOLD),
           ("Mara and Pell are synthetic — a keeper and her companion, "
            "invented for this entry.", SANS_SM, MUTED),

@@ -10,6 +10,26 @@ followed by a different agent that was never told.
 **Mara** (the keeper) and **Pell** (the companion) are synthetic,
 invented for this entry and labelled as such everywhere they appear.
 
+## For judges — five minutes, no keys needed
+
+1. **Run the battery** (30 seconds, offline): the three commands
+   under "Run it" below — 17 tests, every one naming the law it
+   proves.
+2. **Watch the film** (`demo/whole-record-film.mp4`, 4:03): the
+   teach, the keeper's gate, the cold follow, the witness, the live
+   merge, the numbers — every frame drawn from a receipt this repo
+   holds.
+3. **Read the live proof's record** (`TRANCHE2.md`): the teach →
+   gate → follow → witness spine, run against a real Meko datapack,
+   step by step; its numbers stand in `measurements/tranche2.json`.
+4. **Check any number** in `measurements/` — only the harness's own
+   output is ever quoted, losses included (the token table's search
+   arm loses to paste at this size, printed as measured).
+5. **Ask the witness's question** — "why did it do that?" — and
+   read Agent C's citation-first answer in
+   `measurements/film-run.json`, each sentence resting on a named
+   memory, session, or promotion.
+
 ## What has actually been proven, live on Meko
 
 One command — `python3 src/proof_roundtrip.py --keeper-go` — ran the
@@ -62,6 +82,14 @@ portal-trace screenshots (`demo/TRACE-EXHIBIT.md`) stand owed, so
 the witness claims the API receipts only. Every word in the film
 and deck is DRAFT until the batched exact-text pass.
 
+**Tranche 6 raised the presentation** (`TRANCHE6.md`): the film
+re-timed so its hook lands in the first seconds and its close
+carries what comes next; the deck grown to eleven slides — a
+proof line on the title slide and a closing slide for what comes
+next; this README given a judges' path, a criteria map, and a
+limits section. Every raised word is DRAFT under the same
+exact-text pass; the evidence underneath did not change.
+
 ## The pattern
 
 - **One record, named sections.** Identity, goods, decisions, cards,
@@ -86,6 +114,57 @@ The pattern is credited where it stands: it is the record law of the
 house that built this entry (the Spark Update Gate, Nov 27, 2026 — no
 build ships without round-trip proof; migration is lossless only),
 running in public, at miniature size, on Meko.
+
+## How it maps to the judging criteria
+
+- **Use of Meko (30%).** Five of Meko's six named parts are
+  exercised and proven live: *conversations* (the teach, follow,
+  and witness sessions, saved and cited), *memory* (private
+  candidates, the keeper's `memory_promote` gate, the shared
+  layer), *learning* (Meko's self-learning surface named a real
+  gap on this datapack; the closure was replay-verified,
+  `measurements/selflearning.json`), *knowledge* (the
+  provenance-screened library the agents draw on), and *decision
+  tracing* (the witness answers from the traces, citation-first).
+  Context is shared between agents throughout — that sharing is
+  the entry. Two sub-points stand unclaimed, in the open:
+  *artifacts* are not used, and no Postgres dataset is blended
+  into the context — the datapack on Meko is the context whole.
+- **Impact and usefulness (25%).** Every coding agent that starts
+  cold re-derives what another agent already learned, or drifts
+  to the default — this entry's control run did exactly that.
+  The pattern here (teach once, gate by the keeper, follow cold)
+  is the shape of a team's agent fleet keeping one governed
+  memory instead of a pile of transcripts.
+- **Technical implementation (20%).** A 17-test battery, each
+  test naming the law it proves; the whole demo path walked end
+  to end in one live run (`src/demo_walk.py`); one thin Meko
+  adapter module, so an API change costs hours, not the entry.
+- **Innovation (15%).** The keeper's gate as a first-class act —
+  a learning is a candidate until a person promotes it — joined
+  to additions-only union and refusal-on-damage: shared memory
+  with a constitution, not just a store.
+- **Presentation (10%).** A 4:01 film whose every frame is drawn
+  from a receipt in this repo, an eleven-slide deck whose every
+  claim names its evidence, and this README's five-minute judges'
+  path.
+
+## Limits, stated plainly
+
+- One decision, one keeper, one companion, one datapack: a
+  demonstration of the pattern at miniature size, not a powered
+  evaluation. The follow was proven across two client
+  implementations, not across model families.
+- Search-as-returned costs more tokens than paste at this size
+  (the numbers section prints the loss); the pattern's token win
+  is in the found rows an agent actually reads, and in not
+  carrying the record at all.
+- The witness's portal-trace screenshots stand owed
+  (`demo/TRACE-EXHIBIT.md`); until those slots are filled, the
+  witness claims the API receipts only, and the film and deck
+  say so on their faces.
+- The film is silent and caption-led; its frames are the runs'
+  own terminal lines, wrapped and never cut.
 
 ## The numbers (measured here, reproducible here)
 
@@ -149,7 +228,9 @@ against is real and checkable.
 ## Run it
 
 ```sh
-python3 -m unittest discover -s tests -v   # the battery: spine 12/12, adapter mock 2/2
+python3 -m unittest discover -s tests -p "test_whole_record.py" -v   # the spine: 12
+python3 tests/test_meko_client_mock.py                               # the adapter mock: 2
+python3 tests/test_tranche4.py                                       # the Tranche 4 proofs: 3
 python3 src/mites_measure.py               # the local token table
 python3 src/demo_record.py                 # the record, read back whole
 ```

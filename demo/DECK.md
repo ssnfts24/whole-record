@@ -1,6 +1,6 @@
 # The deck — full text (DRAFT)
 
-**Deck:** *Whole Record — One Memory, Carried Whole*, 10 slides, rendered by `src/make_deck.py` to `demo/deck/slide-01..10.png` and `demo/whole-record-deck.pdf`.
+**Deck:** *Whole Record — One Memory, Carried Whole*, 11 slides, rendered by `src/make_deck.py` to `demo/deck/slide-01..11.png` and `demo/whole-record-deck.pdf`.
 Every word below is DRAFT until Aaron's batched exact-text pass (Touch 2). This file is generated from the same source as the slides; edit the script, not this file.
 
 ## Slide 1 — Whole Record
@@ -11,6 +11,8 @@ One Memory, Carried Whole.
 An agent's learning, kept whole, gated by its keeper, and carried to every other agent — on Meko.
 
 Mara, the keeper, and Pell, her companion, are synthetic — labelled here, as everywhere in this entry.
+
+Proven live on Meko, not staged: taught once, gated by the keeper, followed cold by two different clients. Every claim in this deck names its receipt.
 
 *Evidence: this repository — github.com/ssnfts24/whole-record*
 
@@ -116,3 +118,16 @@ Against the free tier's lifetime allowances — 1,000 conversation turns · 10,0
 One memory. Every agent. Nothing lost.
 
 *Evidence: the meter count, TRANCHE2.md (counted from the run's own calls)*
+
+## Slide 11 — From a miniature to a working tool
+*What comes next*
+
+- This entry is the pattern at miniature size: one decision, one keeper, one datapack. The pattern itself is size-free — named sections, a keeper's gate, additions-only union, refusal on damage.
+
+- Next: a fleet of coding agents on one governed record — project decisions taught once, promoted by their keeper, followed cold by every new seat, each answer traceable to who taught it.
+
+- And the witness at production size: “why did the agent do that?” answered from traces in under two minutes, for any act the record carries.
+
+One memory. Every agent. Nothing lost.
+
+*Evidence: the pattern, src/whole_record.py; the road, this deck — Slides 3, 5, and 6*

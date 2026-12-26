@@ -12,7 +12,7 @@ everything after it proves it was real.
 
 ---
 
-### Shot 0 — Cold open (0:00–0:25)
+### Shot 0 — Cold open (0:00–0:14, re-timed in Tranche 6 so the hook lands first)
 - **Picture:** two empty agent windows. Between them, one record, closed.
 - **Caption:** "Every agent starts from zero."
 - **Caption:** "Yesterday, Mara taught one of them something. Watch the other one know it."
@@ -59,6 +59,9 @@ everything after it proves it was real.
 - **Caption (closing):** "One memory. Every agent. Nothing lost."
 - **End card:** the entry name, the repo address, Mara and Pell labelled
   as the synthetic keeper and companion they are.
+- **End card, second line (added in Tranche 6, DRAFT):** "What comes
+  next: a fleet of coding agents on one governed record — taught once,
+  followed cold, every act answerable from the traces."
 
 ---
 

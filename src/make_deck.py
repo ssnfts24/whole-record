@@ -1,6 +1,8 @@
 """Render the submission deck — and its text, from one source.
 
-Ten slides for *Whole Record — One Memory, Carried Whole*, built
+Eleven slides for *Whole Record — One Memory, Carried Whole*
+(Tranche 6 added the closing "What comes next" slide and the
+title slide's proof line), built
 from demo/DECK-SKELETON.md as amended by Tranche 4 (the live merge
 on Slide 3, the second client on Slide 5, the walk's token table
 on Slide 8) and struck in Tranche 5. Every claim names its
@@ -60,6 +62,9 @@ SLIDES = [
                   "and carried to every other agent — on Meko."),
             ("p", "Mara, the keeper, and Pell, her companion, are "
                   "synthetic — labelled here, as everywhere in this entry."),
+            ("p", "Proven live on Meko, not staged: taught once, gated "
+                  "by the keeper, followed cold by two different "
+                  "clients. Every claim in this deck names its receipt."),
         ],
         "evidence": "Evidence: this repository — github.com/ssnfts24/whole-record",
     },
@@ -222,6 +227,26 @@ SLIDES = [
         "evidence": "Evidence: the meter count, TRANCHE2.md "
                     "(counted from the run's own calls)",
     },
+    {
+        "kicker": "What comes next",
+        "title": "From a miniature to a working tool",
+        "body": [
+            ("b", "This entry is the pattern at miniature size: one "
+                  "decision, one keeper, one datapack. The pattern "
+                  "itself is size-free — named sections, a keeper's "
+                  "gate, additions-only union, refusal on damage."),
+            ("b", "Next: a fleet of coding agents on one governed "
+                  "record — project decisions taught once, promoted "
+                  "by their keeper, followed cold by every new seat, "
+                  "each answer traceable to who taught it."),
+            ("b", "And the witness at production size: “why did the "
+                  "agent do that?” answered from traces in under two "
+                  "minutes, for any act the record carries."),
+            ("q", "One memory. Every agent. Nothing lost."),
+        ],
+        "evidence": "Evidence: the pattern, src/whole_record.py; "
+                    "the road, this deck — Slides 3, 5, and 6",
+    },
 ]
 
 
@@ -278,8 +303,8 @@ def write_md() -> None:
     out = ["# The deck — full text (DRAFT)",
            "",
            "**Deck:** *Whole Record — One Memory, Carried Whole*, "
-           "10 slides, rendered by `src/make_deck.py` to "
-           "`demo/deck/slide-01..10.png` and `demo/whole-record-deck.pdf`.",
+           "11 slides, rendered by `src/make_deck.py` to "
+           "`demo/deck/slide-01..11.png` and `demo/whole-record-deck.pdf`.",
            "Every word below is DRAFT until Aaron's batched exact-text "
            "pass (Touch 2). This file is generated from the same source "
            "as the slides; edit the script, not this file.",
