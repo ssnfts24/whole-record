@@ -144,7 +144,7 @@ running in public, at miniature size, on Meko.
   a learning is a candidate until a person promotes it — joined
   to additions-only union and refusal-on-damage: shared memory
   with a constitution, not just a store.
-- **Presentation (10%).** A 4:01 film whose every frame is drawn
+- **Presentation (10%).** A 4:03 film whose every frame is drawn
   from a receipt in this repo, an eleven-slide deck whose every
   claim names its evidence, and this README's five-minute judges'
   path.
@@ -226,6 +226,8 @@ against is real and checkable.
 - `demo/` — the film script, the full cut plan, and the deck skeleton.
 
 ## Run it
+
+One command runs the whole battery: `./prove.sh`.
 
 ```sh
 python3 -m unittest discover -s tests -p "test_whole_record.py" -v   # the spine: 12
